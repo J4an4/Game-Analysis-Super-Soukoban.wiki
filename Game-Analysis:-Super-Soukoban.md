@@ -6,7 +6,9 @@ The participants who have done this analysis and your GitHub accounts are Alonso
 His responsibilities have been:
 **//La faena**
 
-Team Photo: ![Team Photo](file:///C:/Users/Usuari/Documents/Foto%20grupo.jpg)
+Team Photo:
+![Foto grupo](https://github.com/J4an4/Game-Analysis-Super-Soukoban/assets/160216332/397c6423-579f-4ae5-a458-062e41f550d4)
+
 
 **Index:** 
 > ·General analysis
