@@ -7,8 +7,8 @@ His responsibilities have been:
 **//La faena**
 
 **Index:**
-·General analysis
-·Design
+`·General analysis`
+`·Design`
 ·UI
 ·Audio
 ·Art
