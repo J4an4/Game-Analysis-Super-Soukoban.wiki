@@ -17,6 +17,6 @@ Team Photo:
 
 > ·[UI](https://github.com/J4an4/Game-Analysis-Super-Soukoban/wiki/UI)
 
-> ·Audio
+> ·[Audio](https://github.com/J4an4/Game-Analysis-Super-Soukoban/wiki/Audio)
 
 > ·Art
