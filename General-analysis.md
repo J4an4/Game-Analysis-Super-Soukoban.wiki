@@ -6,11 +6,16 @@
 
 **Technical Profile:**
 > **Hardware:** Requires minimal hardware specifications, suitable for various platforms including mobile and desktop.
+
 > **Original Resolution:** 640x480
+
 > **FPS:** 30
 
 **History of the Game:**
 > **Original Creators:** Thinking Rabbit
+
 > **Release Date:** 1982
+
 > **Hardware:** Initially released for various Japanese home computers such as the NEC PC-8801 and Sharp X1.
+
 > **History of Versions:** The game has seen multiple ports and adaptations across different platforms over the years.
