@@ -10,6 +10,9 @@ His responsibilities have been:
 > ·General analysis
 
 > ·Design
+
 > ·UI
+
 > ·Audio
+
 > ·Art
