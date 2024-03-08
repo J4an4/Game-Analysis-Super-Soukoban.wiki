@@ -6,9 +6,6 @@
 
 Super Soukoban continues to innovate and evolve, introducing new mechanics, features, and content to keep the gaming experience fresh and appealing, allowing it to stay ahead of its competition. Additionally, being available on multiple platforms, including consoles, PC, and mobile devices, ensures broad accessibility and maximum reach, further solidifying its status as a leading title in the puzzle genre.
 
-
-
-
 **Technical Profile:** 
 > **Hardware:** Requires minimal hardware specifications, suitable for various platforms including mobile and desktop.
 
