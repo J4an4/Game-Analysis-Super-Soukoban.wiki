@@ -1,0 +1,1 @@
+Super Soukoban is a classic puzzle game where players navigate a warehouse environment, pushing crates to their designated locations to clear the stage
