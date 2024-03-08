@@ -8,6 +8,7 @@ His responsibilities have been:
 
 **Index:** 
 > ·General analysis
+
 > ·Design
 > ·UI
 > ·Audio
