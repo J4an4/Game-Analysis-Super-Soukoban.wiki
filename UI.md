@@ -19,8 +19,8 @@
 
 **Pause/Menu Button**
 > **Description:** Allows players to access the pause menu during gameplay, providing options to resume, restart, or exit the current level.
-![ui](https://github.com/J4an4/Game-Analysis-Super-Soukoban/assets/160216332/41f9a5e2-8f42-42d4-8c04-f06e3a19f3dd)
-
 
 
 That images involve all of UI elements in game all boxes, level, bar of limits of steps and icons where the player have to put the boxes.
+
+![ui](https://github.com/J4an4/Game-Analysis-Super-Soukoban/assets/160216332/41f9a5e2-8f42-42d4-8c04-f06e3a19f3dd)
