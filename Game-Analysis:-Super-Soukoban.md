@@ -1,1 +1,5 @@
-Super Soukoban is a classic puzzle game where players navigate a warehouse environment, pushing crates to their designated locations to clear the stage
+Super Soukoban is a classic puzzle game where players navigate a warehouse environment, pushing crates to their designated locations to clear the stage.
+
+**//Photo**
+
+The participants who have done this analysis and your GitHub accounts are Alonso Munoz (GitHub: Pato49. link: ) and Jana Puig (GitHub: J4an4). 
