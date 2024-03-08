@@ -1,27 +1,18 @@
-**Genre:** Puzzle
+**Narrative Structure:** The game follows the journey of a warehouse worker tasked with organizing crates in various storage rooms.
 
-**Similar Games:** Sokoban, Push Crate, BoxWorld
+**Analysis of Each Level:**
+> **Difficulty: **Levels progressively increase in complexity, requiring strategic planning and problem-solving skills.
+> **Items/Power-ups/Enemies/Bosses:** Crates, walls, designated locations.
+> **Collision Layout:** Grid-based movement with collision detection for crates and walls.
 
-**Market Positioning:** Super Soukoban is one of the best games within the puzzle genre. It distinguishes itself from its competition with its complex level design, challenging puzzles, and ingenious mechanics. In this way, it captivates players who actively engage with the game's content, thereby attracting new enthusiasts. Despite the years, the game's customers have continued playing, drawing in more fans with their positive reviews.
+**Gameplay:**
+> **Mechanics:** Players move the character to push crates onto designated locations, clearing the level. Crates cannot be pulled.
 
-Super Soukoban continues to innovate and evolve, introducing new mechanics, features, and content to keep the gaming experience fresh and appealing, allowing it to stay ahead of its competition. Additionally, being available on multiple platforms, including consoles, PC, and mobile devices, ensures broad accessibility and maximum reach, further solidifying its status as a leading title in the puzzle genre.
+> **Objects:** Player character, crates, walls, designated locations.
 
-***
+> **Events/Actions:** In Super Soukoban, players control the main character through a series of levels. Movement is done in four directions: up, down, left, and right, allowing them to navigate through the game environment and solve puzzles. One of the key mechanics of the game is box pushing, where players must strategically move boxes to clear the path and overcome obstacles. This requires careful planning to avoid getting stuck or blocking progress.
 
-**Technical Profile:** 
-> **Hardware:** Requires minimal hardware specifications, suitable for various platforms including mobile and desktop.
+> The main objective of each level is to complete it by moving all the boxes to their designated locations. This task demands strategy and problem-solving skills, as players must anticipate the outcome of their moves to avoid getting stuck or unable to complete the level. These fundamental mechanics form the basis of gameplay in Super Soukoban, offering increasingly complex challenges as players progress through the game.
 
-> **Original Resolution:** 640x480
 
-> **FPS:** 30
-
-***
-
-**History of the Game:** 
-> **Original Creators:** Thinking Rabbit
-
-> **Release Date:** 1982
-
-> **Hardware:** Initially released for various Japanese home computers such as the NEC PC-8801 and Sharp X1.
-
-> **History of Versions:** The game has seen multiple ports and adaptations across different platforms over the years.
+**Controls:** Arrow keys or WASD for movement.
