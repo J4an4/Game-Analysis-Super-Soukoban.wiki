@@ -12,7 +12,7 @@
 
 > **Events/Actions:** In Super Soukoban, players control the main character through a series of levels. Movement is done in four directions: up, down, left, and right, allowing them to navigate through the game environment and solve puzzles. One of the key mechanics of the game is box pushing, where players must strategically move boxes to clear the path and overcome obstacles. This requires careful planning to avoid getting stuck or blocking progress.
 
-> The main objective of each level is to complete it by moving all the boxes to their designated locations. This task demands strategy and problem-solving skills, as players must anticipate the outcome of their moves to avoid getting stuck or unable to complete the level. These fundamental mechanics form the basis of gameplay in Super Soukoban, offering increasingly complex challenges as players progress through the game. //explicarse más. Hecho
+> The main objective of each level is to complete it by moving all the boxes to their designated locations. This task demands strategy and problem-solving skills, as players must anticipate the outcome of their moves to avoid getting stuck or unable to complete the level. These fundamental mechanics form the basis of gameplay in Super Soukoban, offering increasingly complex challenges as players progress through the game.
 
 
 **Controls:** Arrow keys or WASD for movement.
