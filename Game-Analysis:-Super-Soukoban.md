@@ -6,7 +6,7 @@ The participants who have done this analysis and your GitHub accounts are Alonso
 His responsibilities have been:
 **//La faena**
 
-Team Photo: 
+Team Photo: ![Team Photo](file:///C:/Users/Usuari/Documents/Foto%20grupo.jpg)
 
 **Index:** 
 > ·General analysis
