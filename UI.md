@@ -8,7 +8,8 @@
 
 **HUD Analysis**
 > **Score**
-> **Description: **Displays the current score achieved by the player during gameplay, motivating them to aim for higher scores with each level.
+
+> **Description:** Displays the current score achieved by the player during gameplay, motivating them to aim for higher scores with each level.
 
 **Moves**
 > **Description:** Indicates the remaining moves allowed for the player to complete the level, adding a strategic element to gameplay as players must plan their moves efficiently.
@@ -18,3 +19,8 @@
 
 **Pause/Menu Button**
 > **Description:** Allows players to access the pause menu during gameplay, providing options to resume, restart, or exit the current level.
+![ui](https://github.com/J4an4/Game-Analysis-Super-Soukoban/assets/160216332/41f9a5e2-8f42-42d4-8c04-f06e3a19f3dd)
+
+
+
+That images involve all of UI elements in game all boxes, level, bar of limits of steps and icons where the player have to put the boxes.
