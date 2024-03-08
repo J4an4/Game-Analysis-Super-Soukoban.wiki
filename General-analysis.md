@@ -9,7 +9,8 @@ Super Soukoban continues to innovate and evolve, introducing new mechanics, feat
 
 
 
-**Technical Profile:** > **Hardware:** Requires minimal hardware specifications, suitable for various platforms including mobile and desktop.
+**Technical Profile:** 
+> **Hardware:** Requires minimal hardware specifications, suitable for various platforms including mobile and desktop.
 
 > **Original Resolution:** 640x480
 
@@ -18,7 +19,8 @@ Super Soukoban continues to innovate and evolve, introducing new mechanics, feat
 
 
 
-**History of the Game:** > **Original Creators:** Thinking Rabbit
+**History of the Game:** 
+> **Original Creators:** Thinking Rabbit
 
 > **Release Date:** 1982
 
