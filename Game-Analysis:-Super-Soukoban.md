@@ -6,10 +6,9 @@ The participants who have done this analysis and your GitHub accounts are Alonso
 His responsibilities have been:
 **//La faena**
 
-**Index:**
+**Index:** ***
 ·General analysis
 ***
-
 ·Design
 ·UI
 ·Audio
