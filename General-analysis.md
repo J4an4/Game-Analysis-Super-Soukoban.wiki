@@ -6,7 +6,7 @@
 
 **Technical Profile:**
 > **Hardware:** Requires minimal hardware specifications, suitable for various platforms including mobile and desktop.
-> **Original Resolution: **640x480
+> **Original Resolution:** 640x480
 > **FPS:** 30
 
 **History of the Game:**
