@@ -11,7 +11,7 @@ Team Photo:
 
 
 **Index:** 
-> ·[General Analysis](https://github.com/J4an4/Game-Analysis-Super-Soukoban/wiki/General-analysis/_edit)
+> ·[General Analysis](https://github.com/J4an4/Game-Analysis-Super-Soukoban/wiki/General-analysis)
 
 > ·Design
 
