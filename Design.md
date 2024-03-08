@@ -1,18 +1,22 @@
-**Narrative Structure:** The game follows the journey of a warehouse worker tasked with organizing crates in various storage rooms.
+Super Soukoban is a classic puzzle game where players navigate a warehouse environment, pushing crates to their designated locations to clear the stage.
 
-**Analysis of Each Level:**
-> **Difficulty: **Levels progressively increase in complexity, requiring strategic planning and problem-solving skills.
-> **Items/Power-ups/Enemies/Bosses:** Crates, walls, designated locations.
-> **Collision Layout:** Grid-based movement with collision detection for crates and walls.
+**//Photo**
 
-**Gameplay:**
-> **Mechanics:** Players move the character to push crates onto designated locations, clearing the level. Crates cannot be pulled.
+The participants who have done this analysis and your GitHub accounts are Alonso Munoz (GitHub: [Pato49](https://github.com/Pato49)) and Jana Puig (GitHub: [J4an4](https://github.com/J4an4)). 
+His responsibilities have been:
+**//La faena**
 
-> **Objects:** Player character, crates, walls, designated locations.
-
-> **Events/Actions:** In Super Soukoban, players control the main character through a series of levels. Movement is done in four directions: up, down, left, and right, allowing them to navigate through the game environment and solve puzzles. One of the key mechanics of the game is box pushing, where players must strategically move boxes to clear the path and overcome obstacles. This requires careful planning to avoid getting stuck or blocking progress.
-
-> The main objective of each level is to complete it by moving all the boxes to their designated locations. This task demands strategy and problem-solving skills, as players must anticipate the outcome of their moves to avoid getting stuck or unable to complete the level. These fundamental mechanics form the basis of gameplay in Super Soukoban, offering increasingly complex challenges as players progress through the game.
+Team Photo:
+![Foto grupo](https://github.com/J4an4/Game-Analysis-Super-Soukoban/assets/160216332/397c6423-579f-4ae5-a458-062e41f550d4)
 
 
-**Controls:** Arrow keys or WASD for movement.
+**Index:** 
+> ·[General Analysis](https://github.com/J4an4/Game-Analysis-Super-Soukoban/wiki/General-analysis)
+
+> ·Design
+
+> ·UI
+
+> ·Audio
+
+> ·Art
