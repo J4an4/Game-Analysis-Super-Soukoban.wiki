@@ -5,16 +5,20 @@
 
 > **Level 01:**
 
-> **Level 01:**
+> **Level 02:**
 
-> **Level 01:**
+> **Level 03:**
 
-> **Level 01:**
+> **Level 04:**
 
-> **Level 01:**
+> **Level 05:**
 
-> **Level 01:**
+> **Level 06:**
 
-> **Level 01:**
+> **Level 07:**
 
-> **Level 01:**
+> **Level 08:**
+
+>>One interesting thing that we can see it is the bar of score moves and could be in left corner or right corner, it depends on the position of the character.
+>>If it is just too close from the high score and level will change this to the other side.
+
