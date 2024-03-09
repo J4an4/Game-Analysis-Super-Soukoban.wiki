@@ -67,12 +67,18 @@
 
 >>No complex obstacles are present, allowing players to familiarize themselves with the controls and gameplay.
 
+***
+
+
 > **Level 2:** Storage Room Shuffle
 >>The difficulty slightly increases in this level, introducing additional crates and obstacles.
 
 >>Players must navigate around walls and crates to reach designated locations.
 
 >>Strategic planning becomes more crucial as players encounter tighter spaces and limited movement options.
+
+***
+
 
 > **Level 3:** Conveyor Chaos
 >>This level introduces moving conveyor belts that push crates in specific directions.
@@ -81,12 +87,18 @@
 
 >>Quick thinking and precise movements are necessary to clear the level efficiently.
 
+***
+
+
 >**Level 4:** Switchyard Strategy
 >>Switches are introduced in this level, which activate or deactivate certain pathways or obstacles.
 
 >>Players must manipulate switches strategically to create paths for crate movement.
 
 >>Timing and coordination between switch activations and crate pushing are essential to progress.
+
+***
+
 
 > **Level 5:** Hazardous Haul
 >>Hazardous elements such as pits or spikes are added to the level, creating additional challenges.
@@ -95,12 +107,18 @@
 
 >>Precision and careful planning are required to avoid accidents and complete the level safely.
 
+***
+
+
 > **Level 6:** Machinery Mayhem
 >>Complex machinery and moving parts are featured in this level, complicating crate movement.
 
 >>Conveyor belts, switches, and hazards are combined to create intricate puzzles.
 
 >>Players must utilize all available tools and strategies to overcome the level's challenges.
+
+***
+
 
 >**Level 7:** Warehouse Wonders
 >>This level introduces new mechanics and obstacles not seen in previous levels.
@@ -109,12 +127,18 @@
 
 >>Players must think creatively and adapt to changing circumstances to succeed.
 
+***
+
+
 >**Level 8:** Masterful Storage
 >>The final level presents the ultimate challenge for players, incorporating elements from all previous levels.
 
 >>Complex puzzles, hazards, and tight spaces test players' skills to their limits.
 
 >>Only the most adept players will successfully navigate through this level and claim victory.
+
+***
+
 
 Each level builds upon the concepts introduced in the previous ones, gradually increasing in complexity and difficulty. Players must utilize their problem-solving abilities and strategic thinking to overcome each challenge and progress through the game.
 
