@@ -1,7 +1,7 @@
 **Narrative Structure:** The game follows the journey of a warehouse worker tasked with organizing crates in various storage rooms.
 
 **Analysis of Each Level:**
-> **Difficulty: **Levels progressively increase in complexity, requiring strategic planning and problem-solving skills.
+> **Difficulty:** Levels progressively increase in complexity, requiring strategic planning and problem-solving skills.
 > **Items/Power-ups/Enemies/Bosses:** Crates, walls, designated locations.
 > **Collision Layout:** Grid-based movement with collision detection for crates and walls.
 
