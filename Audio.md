@@ -1,7 +1,7 @@
 **Music:**
 > **Track 1:**
-
-[Theme in game](https://youtu.be/OLW4thzKzsI) we linked a video because we have a an issues with the copyright when we tried to install and put the format on Wav
+**we linked a video because we have a an issues with the copyright when we tried to install and put the format on Wav**
+[Theme in game](https://youtu.be/OLW4thzKzsI) 
 
 >**Track 2:**
 
