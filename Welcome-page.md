@@ -9,6 +9,9 @@ His responsibilities have been:
 
 >[Task List](file:///C:/Users/Usuari/Downloads/Task_List__Alosno_Munoz_and_Jana_Puig_%20(2).pdf)
 
+>[Task List_ Alosno Muñoz and Jana Puig .pdf](https://github.com/J4an4/Game-Analysis-Super-Soukoban/files/14549707/Task.List_.Alosno.Munoz.and.Jana.Puig.pdf)
+
+
 Team Photo:
 ![Foto grupo](https://github.com/J4an4/Game-Analysis-Super-Soukoban/assets/160216332/397c6423-579f-4ae5-a458-062e41f550d4)
 
