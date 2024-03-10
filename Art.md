@@ -61,7 +61,7 @@
 **Required Levels for Super Soukoban:**
 
 > **Level 1:** Beginner's Warehouse
->>This level serves as an introduction to the game mechanics.
+>>This level serves has an introduction to the game mechanics.
 
 >>The layout is simple, with crates placed strategically to guide players on basic crate-pushing techniques.
 
