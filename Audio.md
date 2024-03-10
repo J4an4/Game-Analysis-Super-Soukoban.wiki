@@ -1,12 +1,8 @@
 **Music:**
-> **Track 1:** Warehouse Theme
+> **Track 1:
 
->**Track 2:** Victory Fanfare
-[Insert screenshot of area where each track plays]
+>**Track 2:
 
 ***
 
-**FX:**
->**Crate Push:** [Insert link to FX file]
 
->**Level Complete:** [Insert link to FX file]
