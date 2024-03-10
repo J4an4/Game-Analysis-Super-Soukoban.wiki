@@ -2,6 +2,8 @@ Super Soukoban is a classic puzzle game where players navigate a warehouse envir
 
 ![image](https://github.com/J4an4/Game-Analysis-Super-Soukoban/assets/160216332/a46fcaf8-ff44-48ad-857e-09bc492b0a69)
 
+
+
 The participants who have done this analysis and your GitHub accounts are Alonso Munoz (GitHub: [Patoo 49](https://github.com/Patoo49) and Jana Puig (GitHub: [J4an4](https://github.com/J4an4)). 
 His responsibilities have been:
 **//La faena**
